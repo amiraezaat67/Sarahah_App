@@ -315,3 +315,9 @@ export const deleteFromCloudinaryService = async (req,res)=>{
     const result = await DeleteFolderFromCloudinary(folder_name)
     return res.status(200).json({message:"File deleted successfully" , result})
 }
+
+
+export const updatePassword = async (req,res)=>{
+    
+    return res.status(200).json({message:"Password updated successfully" })
+}

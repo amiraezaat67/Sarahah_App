@@ -60,5 +60,7 @@ router.get('/list',
     userServices.ListUsersService
 )
 
+router.put('/update-password' , userServices.updatePassword)
+
 
 export default router;
