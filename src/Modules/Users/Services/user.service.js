@@ -321,3 +321,9 @@ export const updatePassword = async (req,res)=>{
     
     return res.status(200).json({message:"Password updated successfully" })
 }
+
+
+export const forgetPassword = async (req,res)=>{
+    
+    return res.status(200).json({message:"Password updated successfully" })
+}
