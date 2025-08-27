@@ -4,7 +4,7 @@
   "main": "src/index.js",
   "type": "module",
   "scripts": {
-    "start": "cross-env NODE_ENV=prod node .",
+    "start": "cross-env NODE_ENV=dev node .",
     "dev": "cross-env NODE_ENV=dev nodemon ."
   },
   "engines": {
